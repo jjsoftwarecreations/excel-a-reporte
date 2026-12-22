@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+*.spec
+
+# Datos propios: solo se publica el ejemplo inventado
+*.db
+*.xlsx
+!ejemplos/visitas.xlsx
